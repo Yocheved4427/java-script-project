@@ -7,7 +7,7 @@
     min-width: 100vw;
     min-height: 100vh;
     position: relative;
-    background-color:  #333;
+    background-color:  #101010;
     background-image: url("../pictures/background.png");
 }
 .board{
