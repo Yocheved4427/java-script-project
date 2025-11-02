@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastermind</title>
+    <script defer src="../js/game.js"></script>
+    <link rel="stylesheet" href="../css/game.css">
+    <link rel="icon" href="../pictures/1.png">
+</head>
+<body>
+    <audio class="music" src="../audio/Background music.mp3" loop></audio>
+    <audio class="music2" src="../audio/click.mp3"></audio>
+    <audio class="music3" src="../audio/click2.mp3"></audio>
+    <audio class="music4" src="../audio/win.mp3"></audio>
+    <audio class="failure" src="../audio/failure.wav"></audio>
+    <div class="win"><img src="../pictures/win.gif"></div>
+    <div class="failureMessage"><img src="../pictures/failure.gif"></div>
+    <div class="all">
+        <div class="text">Mastermind</div>
+        <div class="board">
+            <div class="tests"></div>
+            <div class="circles2"><div class="circles2Style"></div></div>
+            <div class="choices"></div>
+            <div class="circles"><div class="circlesStyle"></div></div>
+        </div>
+         <div class="massege">Choose a color</div>
+         <div class="colors">
+            <button class="blue c"></button>
+            <button class="darkmagenta c"></button>
+            <button class="lightskyblue c"></button>
+            <button class="red c"></button>
+            <button class="darkorange c"></button>
+            <button class="yellow c"></button>
+         </div>
+         <button class="start"></button>
+         <div class="finish">
+            <div class="yourName txt"></div>
+            <div class="countWons txt">:מספר הניצחונות שלך הוא</div>
+            <div class="countWonsM txt"></div>
+            <div class="games txt">:מספר המשחקים ששיחקת</div>
+            <div class="gamesM txt"></div>
+            <div class="score txt">:השיא שלך</div>
+            <div class="scoreM txt"></div>
+            <button class="return"><a href="game.html">play again</a></button>
+            <button class="home"><a href="home.html">home page</a></button>
+         </div>
+    </div>
+</body>
+</html>
